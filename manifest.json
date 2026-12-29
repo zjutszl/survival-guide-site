@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": 1,
-  "published_at": "2026-12-29T04:06:36.289Z",
+  "published_at": "2026-12-29T04:50:46.022Z",
   "release_key_id": "release-1",
-  "root_fingerprint": "badcee81b446ce660e7c5ca92dbb56360b49898a6446c5db4486d7717db3d5ec",
+  "root_fingerprint": "18b5db3580db65dc782c422377c996fa677cc6a7af75317c3e35192ce0f2457a",
   "locales": [
     "ar",
     "de",
@@ -170,7 +170,7 @@
         "bytes": 21076
       },
       "ar/clone.html": {
-        "sha256": "0ae842505b49b502c5b1a6fd492fb75c7f7c015816eebbd060aef4870ab63605",
+        "sha256": "9397a255073dae5b2fa3a2dec101154909db43f79a88803018d82b4cb944b9cd",
         "bytes": 9593
       },
       "ar/f/critical-trauma/index.html": {
@@ -206,7 +206,7 @@
         "bytes": 9554
       },
       "ar/offline.html": {
-        "sha256": "6fb69b6de46c10184974ba9eefe7cba9cdb70ee42e14d63227938538206dde53",
+        "sha256": "35aef98df1ac88b27d9f08eec00dd8cba2c0204fc8f342bfb4ab99be1b136402",
         "bytes": 83853
       },
       "ar/search.json": {
@@ -320,7 +320,7 @@
         "bytes": 20066
       },
       "de/clone.html": {
-        "sha256": "bc95404fe623f8cffc20e299586c95ca6dc9a0c5d992ccedf6969feb9df1e746",
+        "sha256": "6d1479df69609eabf49a688c54c6a73e0fa36e30334b19de68062726c48daca8",
         "bytes": 8801
       },
       "de/f/critical-trauma/index.html": {
@@ -356,7 +356,7 @@
         "bytes": 8683
       },
       "de/offline.html": {
-        "sha256": "217cb349bf6743fe352b9a768748bd52302e8e58ec2871b1143b587e774b5887",
+        "sha256": "810045a39040aadc82a9e28ddbcdacc9ed8c4dee2ff939d3249fca99a7b6b5ab",
         "bytes": 76837
       },
       "de/search.json": {
@@ -470,7 +470,7 @@
         "bytes": 20272
       },
       "en/clone.html": {
-        "sha256": "d324731ca5b5855bec921a0971af861aa8141e0a4467dc330afe6ddc1a33e9aa",
+        "sha256": "74a50a8719e61ec089bcadaf9254ab2b19b4e014d2d92f9b53e7c0e401c939ad",
         "bytes": 8683
       },
       "en/f/critical-trauma/index.html": {
@@ -506,7 +506,7 @@
         "bytes": 7501
       },
       "en/offline.html": {
-        "sha256": "cabb14021933036fb55d0d0195b97ed8b312ae65808d764c9612b8511138508c",
+        "sha256": "ef6f5490b06abddd326431797bf23004418159f7fbcc0d01dfb382adfaf32366",
         "bytes": 69121
       },
       "en/search.json": {
@@ -620,7 +620,7 @@
         "bytes": 20153
       },
       "es/clone.html": {
-        "sha256": "a8294e1640a5c944117de9e39b6ec86db2c82b5356d48a9a3ea187aad7d64b8f",
+        "sha256": "2543900719c81aa39471836363a096a2525566319e0c95b38c19c4ac5443ef02",
         "bytes": 8791
       },
       "es/f/critical-trauma/index.html": {
@@ -656,7 +656,7 @@
         "bytes": 8722
       },
       "es/offline.html": {
-        "sha256": "247aad33d1e9990b2982493097b75d83bf66a8cff55aa5b11b39a9e95abed11b",
+        "sha256": "281df1aa7b6ee472d326980b87d3750b79a81303ae32ca6cfa63259365d3ef7d",
         "bytes": 78127
       },
       "es/search.json": {
@@ -770,7 +770,7 @@
         "bytes": 20209
       },
       "fr/clone.html": {
-        "sha256": "0aca93d49ec8d13896684f2cbf96e9dfc2e46709bf5b61d169b30025e3c851c1",
+        "sha256": "f63f982e102d0c8c2d4e7ab7b2a6abd6a9098bc767d7f92bfec515cda7d2926c",
         "bytes": 8857
       },
       "fr/f/critical-trauma/index.html": {
@@ -806,7 +806,7 @@
         "bytes": 8754
       },
       "fr/offline.html": {
-        "sha256": "5bd515194631ba6a20767c49951335525b30fb726eec60c45f77d0e4d644bcdf",
+        "sha256": "23b75910636d2c1094a43bb0e1c336ea8b1046c794cabe2b7bf7500b59197429",
         "bytes": 77491
       },
       "fr/search.json": {
@@ -920,7 +920,7 @@
         "bytes": 22788
       },
       "hi/clone.html": {
-        "sha256": "611837833487154a5e2fc629f556199342a00c47540eec6ffd986d4afa6f2bed",
+        "sha256": "3130517273f75601437a7f2180eda840526bae91c893b59539fff3529d0fad26",
         "bytes": 10489
       },
       "hi/f/critical-trauma/index.html": {
@@ -956,7 +956,7 @@
         "bytes": 10783
       },
       "hi/offline.html": {
-        "sha256": "18a4810e7b6a18d5e3a420d476708c056043409a53217e96e24e0a4bc1bdde16",
+        "sha256": "77415616cf3c0d27c332a8547b3729f0fedfaf97d98c052cf67429ccff4a16f3",
         "bytes": 93568
       },
       "hi/search.json": {
@@ -1070,7 +1070,7 @@
         "bytes": 20284
       },
       "ja/clone.html": {
-        "sha256": "a57fe4e28b81eb27287362aec57ebb5a101ee5844fbb36022891f8ddc44690b1",
+        "sha256": "fca95b687cb9714aab04a379a5a26bf8e6e052049d794ae39023292287c971f2",
         "bytes": 9166
       },
       "ja/f/critical-trauma/index.html": {
@@ -1106,7 +1106,7 @@
         "bytes": 8860
       },
       "ja/offline.html": {
-        "sha256": "bcdcb5c6f2b31c9d74702d30113c440da6486acbd1dee95ef9a48c4e82fcd8dd",
+        "sha256": "291829b44a269e9a629ffc8103e12fc416750e1ab1e7a4dc586b6b729695ce4a",
         "bytes": 78628
       },
       "ja/search.json": {
@@ -1220,7 +1220,7 @@
         "bytes": 20088
       },
       "pt/clone.html": {
-        "sha256": "b39d0171a9ac8184fc67bfef5baf0c8d625c88ce6f764080b22b60e3e90d259a",
+        "sha256": "8f8edd004d574980a897c6b3970f7eb36b99fc95515ea11d8b07d1b6aee367a6",
         "bytes": 8754
       },
       "pt/f/critical-trauma/index.html": {
@@ -1256,7 +1256,7 @@
         "bytes": 8695
       },
       "pt/offline.html": {
-        "sha256": "c0472c41cb4b168b166492a9a8f15c079bade7ebeafaa5d29458fb40bc0407ec",
+        "sha256": "f7e6f25d0a2136476288cf61318c31d6e297762a6b795ed06fb2571d311a1753",
         "bytes": 77623
       },
       "pt/search.json": {
@@ -1370,7 +1370,7 @@
         "bytes": 21529
       },
       "ru/clone.html": {
-        "sha256": "c0d36eb1c4d9e34a4bceb38fa16906327ccc4d488350a47ea38c599c2e09a368",
+        "sha256": "d1265a49f35a97b05d56e919275a1ba744c3280cd8d7bcfb01c5825817c2ee2c",
         "bytes": 9845
       },
       "ru/f/critical-trauma/index.html": {
@@ -1406,7 +1406,7 @@
         "bytes": 9818
       },
       "ru/offline.html": {
-        "sha256": "a9407034b397296e24fcd1884ae2faae65dd6b464e12419d36d6427e77c59ef4",
+        "sha256": "485739b0ee91fcff2f12c3a7f427718ed89362d8b9ae4470f92b02758261c95d",
         "bytes": 86948
       },
       "ru/search.json": {
@@ -1520,7 +1520,7 @@
         "bytes": 19353
       },
       "zh-Hans/clone.html": {
-        "sha256": "1eaeb5eced33019baca8934147b65e4a1dc2282bce8d95fa6d3bffc73592382d",
+        "sha256": "e18c09b7c69f5a2768ea156b905ccd2f6c62716c64a1e3989fba34656a2cc14f",
         "bytes": 8776
       },
       "zh-Hans/f/critical-trauma/index.html": {
@@ -1556,7 +1556,7 @@
         "bytes": 7433
       },
       "zh-Hans/offline.html": {
-        "sha256": "aec35ecd97d2ce34392c1ccb6ae5eeb1d86b898da6e980a21cc9dc46af3ea62d",
+        "sha256": "75dd1b1ef27b85280a126858031270ab66fae1b92aa4a25c2ae610c121ecbef4",
         "bytes": 65463
       },
       "zh-Hans/search.json": {
@@ -1670,7 +1670,7 @@
         "bytes": 20014
       },
       "zh-Hant/clone.html": {
-        "sha256": "d5b20b3fb4de63851aecc1fd119283e1a906e1f20b2f416f5f4a53cde07386e4",
+        "sha256": "a7aa1de4d66d1c7223725dd7ad1c2a9efff7d9b1fe87d5afd0afa93ba825dd7c",
         "bytes": 8796
       },
       "zh-Hant/f/critical-trauma/index.html": {
@@ -1706,7 +1706,7 @@
         "bytes": 8753
       },
       "zh-Hant/offline.html": {
-        "sha256": "1ee3fe795a05f67301139dd4bbce04344fc244e2461fe5481490614a5f4e9a20",
+        "sha256": "e456654bf807fc8bba1aba79328913c6860ed3bf48e450da880bf87339220cf4",
         "bytes": 78145
       },
       "zh-Hant/search.json": {
