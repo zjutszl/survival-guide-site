@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "keys_version": 1,
+  "root_fingerprint": "badcee81b446ce660e7c5ca92dbb56360b49898a6446c5db4486d7717db3d5ec",
+  "release_keys": [
+    {
+      "id": "release-1",
+      "pubkey_b64": "7VszHFcEoLp/H+I7V4FZF7Y6Rqllm2pRRLMyZhH0joQ="
+    }
+  ],
+  "revoked_key_ids": []
+}
