@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "keys_version": 1,
-  "root_fingerprint": "c5735c5d2e91f69114db81a8f507866a918e9bb409b0b9cf313359676f68b72b",
+  "root_fingerprint": "3e23737b44ec9383fbb3f6f1907ba8836f8448735a961c0b10b89f24588f469b",
   "release_keys": [
     {
       "id": "release-1",
-      "pubkey_b64": "K1TZ2mnr48x9Xn0oAMqlqSKJRQB5nc4CFbMBx5fOnrk="
+      "pubkey_b64": "bHlnbtLVkat9WFkwuoRUPxWwuGn4y3w8YL+bVyB+LnM="
     }
   ],
   "revoked_key_ids": []
