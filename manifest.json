@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": 1,
-  "published_at": "2026-12-30T04:37:29.045Z",
+  "published_at": "2026-12-30T05:50:43.291Z",
   "release_key_id": "release-1",
-  "root_fingerprint": "05ecbe7469f274d76a7da37f7573ab1ba10f98bbe0677365ccd3b06fe4ee4b64",
+  "root_fingerprint": "b038a7012162b59f7249efc742a43b6f95cd29ae17a39932d46ded70e6ec53a6",
   "locales": [
     "ar",
     "de",
@@ -538,7 +538,7 @@
         "bytes": 139993
       },
       "ar/clone.html": {
-        "sha256": "5065d27640445d27d05985a74048a06d85f15eaf998435e4d51065022b852faa",
+        "sha256": "e39f4963b7c4197e348a377eab8274eea3a6998af9dc01ca27f06702e72f63e5",
         "bytes": 14275
       },
       "ar/d/detection-signals/index.html": {
@@ -626,7 +626,7 @@
         "bytes": 7202
       },
       "ar/offline.html": {
-        "sha256": "e81575f1ad8b6f21c9b4ecc9747a04f94c784e3fd32c2a0baed478b5266a1c54",
+        "sha256": "1fd475091aab13da389269a0295ee857a745963ebf5551b61b11dbef10ea9bf7",
         "bytes": 472049
       },
       "ar/search.json": {
@@ -1108,7 +1108,7 @@
         "bytes": 138983
       },
       "de/clone.html": {
-        "sha256": "d8fb91658d26a0422f96a96e655e31b56e8d6e95c88ad158d4031c99cdd7392b",
+        "sha256": "761cd5364a29ef8dc3e96b371a1e4d519bc37d86dddc2eab3d352805348d9755",
         "bytes": 13483
       },
       "de/d/detection-signals/index.html": {
@@ -1196,7 +1196,7 @@
         "bytes": 6401
       },
       "de/offline.html": {
-        "sha256": "1ffc929ded12117528bd6307a7beb3a1a8224c15f8365c72f3ab29b391c0359c",
+        "sha256": "dc18a91ae3638b227ec249b9b17cb4fdc254dc3509da8236ac96fffb18d95485",
         "bytes": 452648
       },
       "de/search.json": {
@@ -1678,7 +1678,7 @@
         "bytes": 139457
       },
       "en/clone.html": {
-        "sha256": "9b02d90526770f93ef03a8655771832d295cadd641d210d47b402f2c2c1ac377",
+        "sha256": "c75a1367b3c70645ce9ecb6b4f7b6f74587253166020765e5da1bc45719b80ae",
         "bytes": 13365
       },
       "en/d/detection-signals/index.html": {
@@ -1766,7 +1766,7 @@
         "bytes": 6445
       },
       "en/offline.html": {
-        "sha256": "b361f8eedef9e87fa6b46c8d754fbd60f11adbdc88b8a04173010a14a635dbbe",
+        "sha256": "2f86e24e54e4cdc24e108870f07d68bffc6d13e73e47c2cd1d49ac4b1da840a6",
         "bytes": 407398
       },
       "en/search.json": {
@@ -2248,7 +2248,7 @@
         "bytes": 139070
       },
       "es/clone.html": {
-        "sha256": "4c1207b8ddf84334c5ac65d03d1ff74a7e704e6f31244ca14b2bdacfc68b4939",
+        "sha256": "fc397c4d4b03c243a71d84d0c084dc910263bfbdba768cfa29989a82d2eb9aa4",
         "bytes": 13473
       },
       "es/d/detection-signals/index.html": {
@@ -2336,7 +2336,7 @@
         "bytes": 6443
       },
       "es/offline.html": {
-        "sha256": "417b3cb1a1819314a5e1161e13791458a7e30dd48ec64145adea01fa092b09af",
+        "sha256": "b8530d6090292a7ca6e9905fb36e3156e64085ae36d9ef896af6bd5e17793190",
         "bytes": 456552
       },
       "es/search.json": {
@@ -2818,7 +2818,7 @@
         "bytes": 139126
       },
       "fr/clone.html": {
-        "sha256": "28a4bfd04e398caefbbe910ad3128ef687cce3980c2daf6300597ca8f14069d9",
+        "sha256": "5855a8ee53b39c6c84844e9fee0e5ec415b1e3ffc1505a3f28420f2f2934b92a",
         "bytes": 13539
       },
       "fr/d/detection-signals/index.html": {
@@ -2906,7 +2906,7 @@
         "bytes": 6426
       },
       "fr/offline.html": {
-        "sha256": "dd9daaceaa26d7fc74e9cfd12a4284d81d6d31e58140fcdc08bd1ac8028874a4",
+        "sha256": "bb61c859d937de7871b644be3193b7b10f020fde1c8e75328768a518b7fd09f4",
         "bytes": 453158
       },
       "fr/search.json": {
@@ -3388,7 +3388,7 @@
         "bytes": 141705
       },
       "hi/clone.html": {
-        "sha256": "a2767cab79a4037c168e22f922b9ddf61c7bcdc6b92072439ab318e6fc097128",
+        "sha256": "ed1a9ae58d64448c1f6ebd9ba83da9957a52c53c169a88faed62fbeb2b211977",
         "bytes": 15171
       },
       "hi/d/detection-signals/index.html": {
@@ -3476,7 +3476,7 @@
         "bytes": 8042
       },
       "hi/offline.html": {
-        "sha256": "a0cb0b04cd3f154739f448ecd6f2fdd817f4b3c4e57c40f27dd246e9b4ad329e",
+        "sha256": "eccdcbd1890b1bc8d456e476ecaeb02d6be4b86df2bed79afa47a98d972b7ba4",
         "bytes": 500864
       },
       "hi/search.json": {
@@ -3958,7 +3958,7 @@
         "bytes": 139201
       },
       "ja/clone.html": {
-        "sha256": "327237319a773c93464f20e44271c1563f1cfa08da56801a9bcd6ec8c90b9d25",
+        "sha256": "55767f5cc9727c3ca5a3cc1b6cfb023fb78e6084f33757173c655815157c4491",
         "bytes": 13848
       },
       "ja/d/detection-signals/index.html": {
@@ -4046,7 +4046,7 @@
         "bytes": 6558
       },
       "ja/offline.html": {
-        "sha256": "068e9a957ad9c033205f9a5a0e9a12890e53329761dfb9985d623ebcbd4827c0",
+        "sha256": "8bec721fdc3e229776efcb9f708c0081216dcf6455817031a58bf0701195e9e2",
         "bytes": 457280
       },
       "ja/search.json": {
@@ -4528,7 +4528,7 @@
         "bytes": 139005
       },
       "pt/clone.html": {
-        "sha256": "a7bb56371be97181b7911bf0d32246af330da00d2510b45a56e50bc32c902cce",
+        "sha256": "897c1aca33bbdd91dbc3984d8dfaf9b6d53f51f197e24b18d49507929de5b840",
         "bytes": 13436
       },
       "pt/d/detection-signals/index.html": {
@@ -4616,7 +4616,7 @@
         "bytes": 6391
       },
       "pt/offline.html": {
-        "sha256": "5f7a6ef187b37ce0fa0f0a70c2baf5b55de3acdc314e31979f69d8ed07b4c95d",
+        "sha256": "228e59f8055353039ea226972cc94affce2a354f281d61217d0d7c1432840144",
         "bytes": 455077
       },
       "pt/search.json": {
@@ -5098,7 +5098,7 @@
         "bytes": 140446
       },
       "ru/clone.html": {
-        "sha256": "71f2c3420eb2ed616551f053561cd3cf8d728c1e13ec54461751d6c04477d04f",
+        "sha256": "323a0a088fc78fcb165abcfa324b3c863b6b2b2016e878af8342c4cfc4670388",
         "bytes": 14527
       },
       "ru/d/detection-signals/index.html": {
@@ -5186,7 +5186,7 @@
         "bytes": 7246
       },
       "ru/offline.html": {
-        "sha256": "72378d7ef07edeb32aecc4d45b1aa595421effa11a69ce00aab23ad1b1d82680",
+        "sha256": "3c12435addc205694f5ec31d52f4a1b3ba0b6447f8f30a55aa629430a5180833",
         "bytes": 480040
       },
       "ru/search.json": {
@@ -5668,7 +5668,7 @@
         "bytes": 135500
       },
       "zh-Hans/clone.html": {
-        "sha256": "0ba9a399aeb725be57caacfc5bdd3ed49ea7ed56eeab4e41166c7f4e29bd05ca",
+        "sha256": "d19a6a1543435ded8b333d755a561b31aebda5efc3c1dc3c5b843f38aded4c2a",
         "bytes": 13458
       },
       "zh-Hans/d/detection-signals/index.html": {
@@ -5756,7 +5756,7 @@
         "bytes": 6443
       },
       "zh-Hans/offline.html": {
-        "sha256": "f99a0976dfe0be2db900d6bd8f5b27a6dd43d2c74c642ba3793cf67534ab36a5",
+        "sha256": "b47b8074586cffd28d94b1e2dc500297803afd53554d8197114a793f38ecc287",
         "bytes": 397882
       },
       "zh-Hans/search.json": {
@@ -5766,572 +5766,572 @@
     },
     "zh-Hant": {
       "zh-Hant/a/anaphylaxis-seizure-faint.html": {
-        "sha256": "b4993ab59547aac5bd17252754ae8515b34ea9a5cee3a70ae0562427ea4942bb",
-        "bytes": 6445
+        "sha256": "b82a331b3377ecdcb27f08e91bc21c074e102046f293a0b89df78d16c6d6623e",
+        "bytes": 6192
       },
       "zh-Hant/a/ash-lye-soap-hygiene.html": {
-        "sha256": "24859a8642132c99cc5c8518d6486195381c071722d9225ea7747ae0d9319890",
-        "bytes": 6785
+        "sha256": "321d8a0b57fddf6f8804b9feea56fa181fb0aad39c7b0f8885bf2acbfbdcc9bb",
+        "bytes": 6106
       },
       "zh-Hant/a/biosand-charcoal-filter.html": {
-        "sha256": "63d7222480c279e15479af3c1b0c15af7555978c743c582d33ba1d6a7b1e09ba",
-        "bytes": 7276
+        "sha256": "2a81c802d27d1119f60aece331e7a867504362981cc6085a1c4485d1e27d53a3",
+        "bytes": 7185
       },
       "zh-Hant/a/bites-stings-rabies.html": {
-        "sha256": "7cc7893c8e556c3162295572002b7983808c9a39036dec71d81a5cb3f6fedae1",
-        "bytes": 6522
+        "sha256": "0b98524da3c22fc58186f5ae7395106027b40992349ca3842c10c2a54be53d9e",
+        "bytes": 6284
       },
       "zh-Hant/a/botulism-food-poisoning.html": {
-        "sha256": "bbda41d736bf96de05be04ebf73d6ae6d7112689336519d73f67ddd30e64f24c",
-        "bytes": 6865
+        "sha256": "3dd48c08d9bf5d75ca3ec4e455e83412c467ab73d8121f9f4df2f81fb1eb2320",
+        "bytes": 6596
       },
       "zh-Hant/a/bug-in-vs-bug-out.html": {
-        "sha256": "3290e47ca660aaf5b56da1e2091d1e96989ccbc515b09cbd7ac9f87f6444dfaa",
-        "bytes": 7305
+        "sha256": "9a52bafffd010c266c8e023d02294391494b3f55336dc62d8cad9057345ea277",
+        "bytes": 7202
       },
       "zh-Hant/a/burn-inhalation-care.html": {
-        "sha256": "8c4592c21cfab6aa685313a48a2768a81c0b6a6237171e7e28ea4c1b59851bf9",
-        "bytes": 6101
+        "sha256": "c0d8ab49a310c51aca655300a7a2f1c937151e308e95c4c009e3a67525e68cc9",
+        "bytes": 5836
       },
       "zh-Hant/a/caloric-rationing-fasting.html": {
-        "sha256": "16a3d0ce71ebc1540c7d1143b310a7eb656fff859476a146337fbe06cc750207",
-        "bytes": 6590
+        "sha256": "9faf507346f2aa95f3f78e05c6845262ce029fdfcf51b3fa750a8d407e8bf463",
+        "bytes": 6110
       },
       "zh-Hant/a/camp-concealment-security.html": {
-        "sha256": "921edae6cb5a7c692ac74311d081e84b5fb4e5dcd4c528698019eb35fc65c613",
-        "bytes": 7070
+        "sha256": "907a3932d88e7f27e5977335535f9123fec6eb92c26029103d86e21f0c88a85c",
+        "bytes": 6953
       },
       "zh-Hant/a/camp-sanitation.html": {
-        "sha256": "7978b7b0ef5fffcc9b87f5bcd5165eecdc4f1ee8a0cd1bd8939ae25e84f718f6",
-        "bytes": 5785
+        "sha256": "ca6de2f6e5d4a7245a2a951d9426a1b370c2a0985da5c1fc9f976050c0f5fa4b",
+        "bytes": 5485
       },
       "zh-Hant/a/chemical-escape.html": {
-        "sha256": "923362639dcb0f030ef1655f6f0ebd008f77392a4e33ece071874ca07c823f01",
-        "bytes": 5618
+        "sha256": "d389e1d000f471b22df456503e16e51eafbf36a66ca16c6eb87808449cf3d035",
+        "bytes": 5343
       },
       "zh-Hant/a/chemical-water-disinfection.html": {
-        "sha256": "de0917b613ea5026d0c995c86ca535cbba6a824e34c20ced30e4795da4d7790c",
-        "bytes": 6230
+        "sha256": "19793540adb8708687b0fc7dd6b8733e9687e386ed3ffddd53811e44abca3435",
+        "bytes": 6045
       },
       "zh-Hant/a/chest-abdominal-trauma.html": {
-        "sha256": "f7691426089abe464a4d631f1c9c15d78ab6849f49250ab8204bd3ed94354d29",
-        "bytes": 6589
+        "sha256": "0fdd8b4b418c208cdea7da4bf87b746a5e212884ac37ab218a2fd51cc710b887",
+        "bytes": 6207
       },
       "zh-Hant/a/choking-airway.html": {
-        "sha256": "ba0cc875f46be854787c5b5cf03b3c829ce595d13330dff054a71a9c3408aca7",
-        "bytes": 5595
+        "sha256": "2dd8f217eb230f17fb0c23697714fcee4cd236324b580d89062cef7ff433dd9c",
+        "bytes": 5257
       },
       "zh-Hant/a/chronic-meds-vulnerable-care.html": {
-        "sha256": "2070558bbe729ab4b202c4f5d1dc6c6c221df0688e2d90103b4bc926eeb0760e",
-        "bytes": 7597
+        "sha256": "ba2fe47097146e55e6ee5675416de47092b1a8b822178a7df61f6a8587c7e459",
+        "bytes": 7326
       },
       "zh-Hant/a/clothing-footwear-repair.html": {
-        "sha256": "bcf4bbb030f86050461fa1ad6fc0872424f2c3ae820ac773f58bca961a248f83",
-        "bytes": 6643
+        "sha256": "98ba431e5602bdc522d4f9262842ae6b19027e345e9b5f8e8e2466bd72d3c785",
+        "bytes": 6194
       },
       "zh-Hant/a/community-mutual-aid-rebuild.html": {
-        "sha256": "d8f677a85b58a7403838701ff3dd6b117108d833e822368135909ac9e8bab59f",
-        "bytes": 6941
+        "sha256": "9ee1acf7fbaf4ad69c98941c1444909fe2dbf7338b38e624110a4bafabcba620",
+        "bytes": 7110
       },
       "zh-Hant/a/contaminated-waste-body.html": {
-        "sha256": "a116312d1bc8ada7103387e72680b972cce7c9ddbe90fa0cfc9c2b812c52ced4",
-        "bytes": 6707
+        "sha256": "54b0d4ac3e1a98a56e734f691bc6dc141324a30415d7e15ec9f16c7466f1bce1",
+        "bytes": 6454
       },
       "zh-Hant/a/cpr-drowning-shock.html": {
-        "sha256": "b42c6dd5d68cdf4a1883f48a714116d1ad59dca37abff14838a844e5095dd093",
-        "bytes": 7727
+        "sha256": "a34bd533f54a846df8f88c092c64bd229beb30105275f2d20cce650ffc975086",
+        "bytes": 7286
       },
       "zh-Hant/a/crush-syndrome-trapped.html": {
-        "sha256": "218b5aaac1a36f3b146d534a304f31c59781426f075a744c7de8219a2de496b9",
-        "bytes": 6709
+        "sha256": "9dae1080b9ff03089d50651109441eef8e0c73989278ea54ebdb82b80d698c5a",
+        "bytes": 6413
       },
       "zh-Hant/a/debris-shelter.html": {
-        "sha256": "020714b87f8599b2fee5c6171437321be7f56d13fe8b33faf61a4e149ee12c7f",
-        "bytes": 6544
+        "sha256": "ee3ca9c4abf3906828153cd64e9fd3e001913385aaab4ee65cf20285acc4ceb7",
+        "bytes": 6088
       },
       "zh-Hant/a/dental-emergency-field.html": {
-        "sha256": "e7c4262d81ee169050574e79d6eeaeab2a3bbb4ebb1c0ed9de19431148494189",
-        "bytes": 6949
+        "sha256": "4a94e458594867d735a7c9bb09fed6da0ccd7757435e683e0bb64c72eefadfca",
+        "bytes": 6674
       },
       "zh-Hant/a/desert-sun-shelter.html": {
-        "sha256": "2c81405ab51a4f0d9784e67c692942c05a403383c44519c2600a1487b9b0ba6d",
-        "bytes": 6174
+        "sha256": "ee4a5b9c5eaaf7852d393466335bea19a6407d27603899584ccb71585d1d3aba",
+        "bytes": 5896
       },
       "zh-Hant/a/device-power-conservation.html": {
-        "sha256": "b374ef70fbdc26d47791c84d629f42a06ccc964c9752e1bd56f9167b6abb60eb",
-        "bytes": 6722
+        "sha256": "fa5d6e1e7be4b1a96fe8cf37f799fb1467532e7047b1635ea5702e95a98b66f6",
+        "bytes": 6694
       },
       "zh-Hant/a/drying-smoking-salting.html": {
-        "sha256": "f4140bb32e3896f6d8fd0456c09185e7588fc5009a49a29d41498b06f7d06313",
-        "bytes": 6703
+        "sha256": "1dd8a6d81c1bfeded965d01b989685ddc35fdb2aef925187ded05b700c5256fe",
+        "bytes": 6584
       },
       "zh-Hant/a/earthquake-collapse-safety.html": {
-        "sha256": "d4732c5cc3bf14a08b655aa5e7b71cfba9ec6280a7bbc4c99d2ce51bf3f486e6",
-        "bytes": 6569
+        "sha256": "cc7bce389e7e0a2a43c3c07c435e9c214072512a0da64f4a6eebd72ebdebfaf0",
+        "bytes": 6247
       },
       "zh-Hant/a/edibility-test.html": {
-        "sha256": "009b8203cadbd9974bc874cad50396e7ec6194bb71361f62f713b6b0dbeed6f1",
-        "bytes": 5668
+        "sha256": "6848f18317c5636a432bc129cf6a864a0293a0335679517a7de76992c2f341e0",
+        "bytes": 5284
       },
       "zh-Hant/a/ember-transport-tinder.html": {
-        "sha256": "7f4c74ad681a130ea9ac18b6eb9f3487bf21bc8750bcdf6ffe1a32b10106aa3f",
-        "bytes": 6593
+        "sha256": "0da697288b453de12918e057c688b09e75e1948795258a96cc88bb89b3e28481",
+        "bytes": 6273
       },
       "zh-Hant/a/emergency-childbirth-basics.html": {
-        "sha256": "c2f313e0b939c99250b77ba6ec80273583fa98a7a29a59fe9e1118a0d9f85c2e",
-        "bytes": 7889
+        "sha256": "74802234d965e673b8c173ee98799c5300d6f0238fbe11d2c99f61c1e33880cc",
+        "bytes": 7470
       },
       "zh-Hant/a/emergency-radio-bands.html": {
-        "sha256": "e6b58a5a5482b6df1d3b2b1259f35b51a7606332d02a7822d2387c97f5384043",
-        "bytes": 6318
+        "sha256": "3d66154a53033d9b6f1334f68b2111891a9f511518ecefee26d07f9283ba5138",
+        "bytes": 6095
       },
       "zh-Hant/a/emergency-water.html": {
         "sha256": "e2055f7c06a0a37c88a08b5a177fd47a6d000c34b7a20777797a11f1c498e506",
         "bytes": 6302
       },
       "zh-Hant/a/emp-offgrid-protection.html": {
-        "sha256": "9e38d4dd288f5d9b44b2d9634ff499987c94b717ed14884ede9e1f6827b82677",
-        "bytes": 5854
+        "sha256": "31d96abc7c3255f8f4ee84b2adcdc912ca6c28ae3990040f7142aa410290b103",
+        "bytes": 5708
       },
       "zh-Hant/a/env-indicators.html": {
-        "sha256": "99f7ae295e47dfbc975088a2ca7b373b18fcfc92b421e0d1c8ca662455f7dc0d",
-        "bytes": 6067
+        "sha256": "2fdb7f8880bf38e3c11dafaed7650efa900c069f4eb41efe525da2194de19858",
+        "bytes": 5534
       },
       "zh-Hant/a/essential-knots.html": {
-        "sha256": "473212f404695508735f725196e16fdca4b71a6ff9118721a9f71d3aea6c365f",
-        "bytes": 6508
+        "sha256": "848d79dd00f87ddbb2eb03f6144e557142113ef7e241e21376b732918ecaba6c",
+        "bytes": 6131
       },
       "zh-Hant/a/evacuation-route-rally.html": {
-        "sha256": "aaeb08c7b2849f048b2630b286143280b3d8893d995a0a73e06f94443b67bf87",
-        "bytes": 7011
+        "sha256": "601799267bb18aba25047d6d458221299d05f6a400734f3e37e4049ff990def8",
+        "bytes": 7190
       },
       "zh-Hant/a/extreme-cold-hypothermia.html": {
-        "sha256": "f0525e4fc89b1826ec91f1f125cbe6bc32b053dee554a1022052b78f7ca04538",
-        "bytes": 5936
+        "sha256": "b2c74245640bbcaab176c00003d1aa95aba682f743a24e55098838ed075e195e",
+        "bytes": 5564
       },
       "zh-Hant/a/extreme-heat-stroke.html": {
-        "sha256": "6ff418d4e0a3153a202033dc7e7fadbd3bc959167a4058d93854c175edd15fc5",
-        "bytes": 5869
+        "sha256": "9552fe48fea656c5f84fab2c441c3efb64a6610f0cdf4d93d15a46a079335099",
+        "bytes": 5555
       },
       "zh-Hant/a/eye-ear-foreign-body.html": {
-        "sha256": "3b7699ef05fe6131ec749f3712ff451cb0469dedddb0fdd0b072276734c2fe52",
-        "bytes": 7197
+        "sha256": "a1531db6a35f6a2b57d2ef0fea296905b00280b443722919371bfd8b089f7c2e",
+        "bytes": 6853
       },
       "zh-Hant/a/field-repairs.html": {
-        "sha256": "b144b30614e71ed2f3df1c650d85ca354d210f7c01e110a375ccc2d652df8d74",
-        "bytes": 5531
+        "sha256": "d4f1b92c035d706053994f69c0e71f9328333b86b96ae4c00f1542002ce668d4",
+        "bytes": 5147
       },
       "zh-Hant/a/field-triage-vitals-log.html": {
-        "sha256": "17f7ce28877d98d67618e6a8119a110f07641e78d32756ffa997c9c6cd342f94",
-        "bytes": 8494
+        "sha256": "cec93f04bf306b43c8ddadf81b16c81cb0a317fc69da2249b294f2584e6c4a59",
+        "bytes": 8271
       },
       "zh-Hant/a/field-weather-reading.html": {
-        "sha256": "36c8ec3d5a3b601041d20fa5de24d46944f788034d368444874f61e1ba37b5a0",
-        "bytes": 6073
+        "sha256": "e0923815579d0b6635dca9f08616c21a261216ab5a4d7ecfa364ab9527112cfa",
+        "bytes": 5991
       },
       "zh-Hant/a/find-water.html": {
-        "sha256": "aa972e3c2eee08a2ca1ba7f13d48b5ee0c5f7457419bb71b411db88dddf03ece",
-        "bytes": 5628
+        "sha256": "a37d33f58d0e84b972685f7613fc84f9a5ef44444deda4e43990cc79985db167",
+        "bytes": 5199
       },
       "zh-Hant/a/fire-no-matches.html": {
-        "sha256": "91fd046829af8696df94b205636e75502314111533c38e5497c7d0833ba60d19",
-        "bytes": 5636
+        "sha256": "4e1ee17ce713a383c139df82f738d1e6748c275ac2d1dc5ee305f58f19456c75",
+        "bytes": 5193
       },
       "zh-Hant/a/fire-stealth-fuel.html": {
-        "sha256": "ba8168ac2a3b538b35d23fa6e29866216d9021cd8909031dfd492166ae1ff8e1",
-        "bytes": 5516
+        "sha256": "2b0e130042d3772556f0dc59bd642925841cf7e272c570570c8cfc91403100e8",
+        "bytes": 5093
       },
       "zh-Hant/a/flood-flashflood-escape.html": {
-        "sha256": "eb873552449d06e1eb6f91dc1764c7479e112bba97a9e5b126c431bf8b8bfae7",
-        "bytes": 6373
+        "sha256": "3ce6a0b43f6f6073c6c18d59f409842fbff10bd5879df06d456968c8e3b43eab",
+        "bytes": 6066
       },
       "zh-Hant/a/food-preservation.html": {
-        "sha256": "9da79b01cc0c83152476bfb7fc3f17660104e78b72f7550cadb54a69eeee63f8",
-        "bytes": 5752
+        "sha256": "35873acb90991024617eb535289d949fa64e4552b1a555892ea54d9fc7c314f7",
+        "bytes": 5307
       },
       "zh-Hant/a/fracture-splint-spine.html": {
-        "sha256": "c79c56b88a8adb697e5a279b26e51cb94488a2ee59c335445bb0e1ed1b97b4e4",
-        "bytes": 6898
+        "sha256": "b5ed7cf76ab13111b0dce47321f0da2afe506b79d267f7b94c3f238605fab5d9",
+        "bytes": 6606
       },
       "zh-Hant/a/go-bag-72h-checklist.html": {
-        "sha256": "808b3b53fabbd497cf1fca315cbcec2a0b0823f38f0d62992b2d200f474dfe44",
-        "bytes": 7664
+        "sha256": "5d432e121772924f255422b36653b6f1d8a4622418985e7342805297e460d827",
+        "bytes": 7393
       },
       "zh-Hant/a/grain-processing-cooking.html": {
-        "sha256": "aae556c16e1b01ccf7c1c4616ae38e4c3ef6700a4aef90fba4fc2c2bdca7deba",
-        "bytes": 6553
+        "sha256": "2b5f29f0629ddef0dcd0777b6255fc7c0aaae1013cf089120046d759d602d547",
+        "bytes": 5950
       },
       "zh-Hant/a/greywater-latrine-longterm.html": {
-        "sha256": "1b663b244d9169f5d5df496d24e2b9670ea1bbd29beef8d7503dc265da47e2e2",
-        "bytes": 7838
+        "sha256": "98529a69967087b91484965d04c0bc4246e102eb18f3a905b383e46d34b5f440",
+        "bytes": 7224
       },
       "zh-Hant/a/group-governance-rationing.html": {
-        "sha256": "753073245287d82055356f743a7391b1a276c4fd681987e4e5549e3f7b754a34",
-        "bytes": 6956
+        "sha256": "d2ed03bc3209daab8de05e28b10f738d2246525ebf0b0087b83d8b9d390596a7",
+        "bytes": 6858
       },
       "zh-Hant/a/group-roles-watch.html": {
-        "sha256": "6b141208a015821133ca3a33b6aa4373c43b003e00f6b9c8edb6b10b83e907ad",
-        "bytes": 5682
+        "sha256": "4783d92712bac190f28e5a3ce039e469000916c47399753ebafd8d0d317b2088",
+        "bytes": 5342
       },
       "zh-Hant/a/home-cache-longterm-kit.html": {
-        "sha256": "b8c5586e7a0553ff0e25f6847e29c12ca773272dbaa55d49a84fe3b2d2988d41",
-        "bytes": 7383
+        "sha256": "59ac8379b1ed04e9ed59b40de43ad9d67f5eb6ba5ea48b86546d0a7396b81341",
+        "bytes": 7384
       },
       "zh-Hant/a/home-isolation-care.html": {
-        "sha256": "bc26e1e90d66f5be57fce2edf41cea0d92fdc534880d829e196411fb53956842",
-        "bytes": 6463
+        "sha256": "6d120f69899c169344d5dfb7b666ffc162b45100ad97a09a9bf19c4e97363f8c",
+        "bytes": 5951
       },
       "zh-Hant/a/ice-cold-water-immersion.html": {
-        "sha256": "c695d8594a9624fcd2e35a944a155c1437036c63b09649b25bd6a9f6f10a84e4",
-        "bytes": 6512
+        "sha256": "398104839d0c6534b122e014cb65f60dc9058e71193ec688c97c7baa8d63bd42",
+        "bytes": 6251
       },
       "zh-Hant/a/improvised-pack-containers.html": {
-        "sha256": "7ea8af83a591f8cad39861e678bcc00c5d133423945f0b8f8e14e19f23407613",
-        "bytes": 6590
+        "sha256": "7d7b8eb6e2619ad390b2800160abade4940b8f1c28b040761cc57dec29808b30",
+        "bytes": 6013
       },
       "zh-Hant/a/improvised-ppe.html": {
-        "sha256": "d8858a42f9df9faa3fc16152cb21300212d2937a2c27fcbcd72fc6fc70878db0",
-        "bytes": 5678
+        "sha256": "abedc6ccc439b85acca68e679daf830000f6e7e6f3684c6be2f3126776df3156",
+        "bytes": 5320
       },
       "zh-Hant/a/improvised-water-air-checks.html": {
-        "sha256": "6ceffb3ecdf9d31cb8cfceaf3c44c670dc28152393280769d8b39c8edd112275",
-        "bytes": 7616
+        "sha256": "653249c0d1a8badef2f8b5a4ef1ccd4ef37f3315aa2f2cc9950ad5e66b42659e",
+        "bytes": 7410
       },
       "zh-Hant/a/infection-abscess-fever.html": {
-        "sha256": "6f19b80a052e9607b089bf326f3965d667b873af1360ffd930eb9833554a1578",
-        "bytes": 6841
+        "sha256": "04bcb7a3183fbc2f1826cc8fb8bc5c5cbcd639639686a13e636276fbd057e09d",
+        "bytes": 6539
       },
       "zh-Hant/a/knife-axe-safety-sharpening.html": {
-        "sha256": "c590e92340a0d070ceaf1da439352698f7a751b22f5aba98deacc4e69f532001",
-        "bytes": 6563
+        "sha256": "6fed74758926b85d42d0e16fc24feefaa9882147b75bc1ae7a22c23e551962b0",
+        "bytes": 5918
       },
       "zh-Hant/a/lacto-fermentation-basics.html": {
-        "sha256": "fe55cd3b602d4fe8bba62abf0813157da652b726a2547c0134cf27dae2661a7f",
-        "bytes": 6448
+        "sha256": "8e555a9a51d0b65210d4f164eba8f65bbb0f8a6af46ac30190a78cf48adbc313",
+        "bytes": 6225
       },
       "zh-Hant/a/landslide-avalanche-escape.html": {
-        "sha256": "4e7e052a75ca92e747a51a78f7a0f7fd41eb0181699cc658f6563a1b34d53b5c",
-        "bytes": 6727
+        "sha256": "93c4834dee65ea22437a85c9699eefb0a66551def0c7145dffd212dad7fe2748",
+        "bytes": 6526
       },
       "zh-Hant/a/lashing-shelter-frames.html": {
-        "sha256": "8bd0edf201f67be98d3a0f4faa460b572a13f35f941f8798bb7a5fb6e3d08005",
-        "bytes": 7445
+        "sha256": "ecf2847a1bf0521daa8e450ddfe62fe352b180915c2401e535538422c1c779cb",
+        "bytes": 6838
       },
       "zh-Hant/a/laundry-bedding-lice-control.html": {
-        "sha256": "7e51ea73fb5931c457e11cb0376508d21fe79c24bbc296d3e3b296061e420d0f",
-        "bytes": 6707
+        "sha256": "8ad8e9f9066880199e126bd2cb108473d1340e3efec7b384a42b488df41f15fa",
+        "bytes": 6155
       },
       "zh-Hant/a/load-hauling-mechanical-adv.html": {
-        "sha256": "1b961b73dc7a1386c609f9c7008743d5a3de6f0b97dfc0f31eb4900bf9f4e962",
-        "bytes": 8172
+        "sha256": "8eb0c41fc30814626ba5b9afa2a922f64f35d8d77f041447f80dd414d1420870",
+        "bytes": 7332
       },
       "zh-Hant/a/long-term-routine-morale.html": {
-        "sha256": "b486c28fc7253ef258e622f04d7f7028a17bb310be631b1a9a262daf2b352d36",
-        "bytes": 7123
+        "sha256": "911c797af42f622a78e755e5f76d2e825a878178a3afdfad483511e7f697421c",
+        "bytes": 7179
       },
       "zh-Hant/a/low-water-irrigation-pest.html": {
-        "sha256": "5acd18ecb8ed1c4315c8ab4afcd701f0d606ffe773dca8252193ffb1f904eac7",
-        "bytes": 7454
+        "sha256": "5fb9031f816c5eaf452dc3ca7d9e982f5ca1aaa186648733105041ca8126cbd1",
+        "bytes": 6781
       },
       "zh-Hant/a/map-compass-navigation.html": {
-        "sha256": "e52d4529d2efe76c70ff1f5e08e04ef7deaf813bc5c0af891f2996257062270b",
-        "bytes": 7347
+        "sha256": "eb4dc9df269a74575d98d10f51ebe223a9b4b61dd7d00f0927de0ef32bc70079",
+        "bytes": 7037
       },
       "zh-Hant/a/natural-cordage-making.html": {
-        "sha256": "ac29d7b3eef934096de88727b2143e135cd918e47cee46fa60ecbe6b07961f2d",
-        "bytes": 6499
+        "sha256": "c3565e51a76fcf3db2ae89295702ce01804ac70559aa1be709551069b784b6dc",
+        "bytes": 5890
       },
       "zh-Hant/a/navigation-signals.html": {
-        "sha256": "2a4365e7339462b2da41343571b86ede963528bccb760d0b2f35998cf8f690d4",
-        "bytes": 5784
+        "sha256": "8f6f7fc65d9b8610dbc4deb8af4c452705ca7fc2d649b99a1417dca8644f9346",
+        "bytes": 5330
       },
       "zh-Hant/a/nuclear-fallout.html": {
         "sha256": "7ccad7b33748889c29aa22e2408a03e4a54e23c8c2ceba6e163cf0305355c8ac",
         "bytes": 6328
       },
       "zh-Hant/a/nuclear-flash-blast-fire.html": {
-        "sha256": "9aa5c914ff9a8ed9596b942c6c7a0484340d0ae6915a3fd98ebe973de107e5f6",
-        "bytes": 6129
+        "sha256": "3448ffdef809a7e8c2b8a100b0fcab450a632443c5aeef35eba2dd06ee26efcf",
+        "bytes": 5803
       },
       "zh-Hant/a/offgrid-lighting-safety.html": {
-        "sha256": "fcc8a1bbd012649f156a308261668a1abe2848b9071fcf03b6a6ae217d3655ec",
-        "bytes": 6576
+        "sha256": "2a2dd9c033f7c0c00ca07a0d94deb2e5172c57b7cc414822af6de8eda2803d9c",
+        "bytes": 6343
       },
       "zh-Hant/a/ors-diarrhea-formula.html": {
-        "sha256": "2bae7b4c0386fbbcdf6523878110ec6277d94caea0c88776cba9188d5ebf6f0c",
-        "bytes": 6232
+        "sha256": "ccc05318ed4a96cfed2b1f9d86a05f0ef022bb5cd7559c64e1653288ea60b436",
+        "bytes": 5977
       },
       "zh-Hant/a/pandemic-isolation.html": {
         "sha256": "1f69df2b8982de36e8b0466328197c26f48f5950d27ce7c72af8a66b9c5d8e10",
         "bytes": 5327
       },
       "zh-Hant/a/passive-traps-fishing.html": {
-        "sha256": "666a452a8a5f7484515b678c397073e955c78022aedc6d2444c614d5e7edb7bb",
-        "bytes": 6206
+        "sha256": "020e8211f261edbc8ce7b4e5c77db4cc85fecd7b2a5ef93a427ac4bed3964f20",
+        "bytes": 5932
       },
       "zh-Hant/a/plume-wind-route-planning.html": {
-        "sha256": "de4d6e4ac42bd5e6099307ad66174ea7c72794cc38897d9c6045b4f89147e0fc",
-        "bytes": 6746
+        "sha256": "b382f63a3badef9bc492326e9a77bee382dceda83c9137233246501311210f8b",
+        "bytes": 6523
       },
       "zh-Hant/a/portable-solar-battery.html": {
-        "sha256": "c467996747d6c99c8ef9030873671ec563469eeb5c2f3553704a9750bab03135",
-        "bytes": 6875
+        "sha256": "871fe84bc0d0dadba5552a888ff293c507629ec651d219c240314a0d6cc20d02",
+        "bytes": 6885
       },
       "zh-Hant/a/post-crisis-return-hazards.html": {
-        "sha256": "d5f581100ae95e9143232595c6dc4606a915d326ba83b520a68131fc758530bb",
-        "bytes": 7430
+        "sha256": "ca5e2acabd33d9ac422d7889b6e77ea0fd7e75031fd2ab835103462e681e7e69",
+        "bytes": 7476
       },
       "zh-Hant/a/post-fallout-safe-gardening.html": {
-        "sha256": "53fcc3bccc04f153837cea493515969ee7d5cb84de566bff28ac6dad66107fdb",
-        "bytes": 7505
+        "sha256": "b2a1b327b8da81bb3a9a5882613b4aea10141bf1299bbcd0522e88db2bf6b396",
+        "bytes": 6793
       },
       "zh-Hant/a/potassium-iodide-ki.html": {
-        "sha256": "aea382e36f64cfa09ea5e8de1d1c67444128b958db01e919ea511cae13f7801c",
-        "bytes": 5908
+        "sha256": "5b4e8e4bb3f55580f81def7df325b871b069f03dc996aa7b4bd98cb7284788b4",
+        "bytes": 5706
       },
       "zh-Hant/a/protein-poisoning-nutrition.html": {
-        "sha256": "d4ed40c95985bf3e39a604ee5db4ce975a3a0413c7710e0071cc98863e8468b1",
-        "bytes": 6326
+        "sha256": "a420184d9df4ae54bd10e774a2c72f3047a0fecb7d30769534d92fa8f8f66a54",
+        "bytes": 6182
       },
       "zh-Hant/a/radiation-decon.html": {
-        "sha256": "b8facd7c169daee742db4e04a98a589e379ae0ff4747f82e593b5b55a8faccaa",
-        "bytes": 5408
+        "sha256": "8afbb4e19ca518b8a35ed6c1fc21137a391d51a88da8dedb59385062a46d6ebc",
+        "bytes": 5200
       },
       "zh-Hant/a/radiation-food-water-safety.html": {
-        "sha256": "26f1b88f4eed66b736cdf1de97b59d8d8c2dbc5ec494d14fda11b2edf5012934",
-        "bytes": 6121
+        "sha256": "768151369a5e05bb871176f01a233ba6d745caf49b1a74ca085b1135c8e3cc01",
+        "bytes": 5957
       },
       "zh-Hant/a/rain-dew-snow-water.html": {
-        "sha256": "197bb3b1f5cb9baf6c213d8f087c4337e0522b80b4001bcfb2a26655cb99486d",
-        "bytes": 6099
+        "sha256": "dfa55b8882d2b170af86b18ce5fb53d183bf8a3ef42e90d24b12b0e40efc4441",
+        "bytes": 5812
       },
       "zh-Hant/a/respiratory-gi-parasites.html": {
-        "sha256": "58b5fc98abe638b8cf2cbccc3dd52f7c9d13b794608ebd49cbe9673c14c5a86c",
-        "bytes": 7510
+        "sha256": "bd8f8bc313ff700508173ef030f15b770538288c6dee03d9ef63de40f6e7ea4a",
+        "bytes": 7122
       },
       "zh-Hant/a/rocket-dakota-stove.html": {
-        "sha256": "eac5b517e6432f6938727e525cc7316f1f9ae86b2e97084996cb67cb6773aaf5",
-        "bytes": 7878
+        "sha256": "476f5509479f8a6934a7b270ff34e6ae60c4cc4183e93b41fdf35fe891a1cb9d",
+        "bytes": 7634
       },
       "zh-Hant/a/root-cellar-grain-storage.html": {
-        "sha256": "33daeacf89aa5195c8ef177b833c2dd30c661172b693e31a1aff456399ab60b6",
-        "bytes": 6621
+        "sha256": "49e885604bc8724dea43aa35f85ae4499421d806ee2d1b9e4c662ec4a8672bc1",
+        "bytes": 6379
       },
       "zh-Hant/a/safe-butchering-parasites.html": {
-        "sha256": "06380ef618ac19a7bda8096cd9f71aa2e252de38d72af9190c923439d6fd1e84",
-        "bytes": 6352
+        "sha256": "e71910715fe28809d7f924ab10a0d9a2a94955893cb696ec1b517e831d51ed7d",
+        "bytes": 6278
       },
       "zh-Hant/a/safe-heating-co-prevention.html": {
-        "sha256": "bee90672aff78bd11656eb47569049d3b44a684a1f95a61a0880d48e0861a79c",
-        "bytes": 6956
+        "sha256": "8d441758c12de31eeac615a62ac4375d0e3da15a8662d9a3fdf8cad2657a226c",
+        "bytes": 6849
       },
       "zh-Hant/a/safe-wild-plants-basics.html": {
-        "sha256": "b59eed33fb6c9c429fd9cdb8325c761dce72354f7185d4d5d60a6c3f0ee5ded5",
-        "bytes": 6510
+        "sha256": "3d202c34e41faafb438fe27d5873fb11949dca825248fea929497bcfd0dd9f77",
+        "bytes": 6013
       },
       "zh-Hant/a/seed-saving-storage.html": {
-        "sha256": "2b8bd0b457c3f1878d9be47d5dab6c591a3c35a031c2a6865ec10bd6bf684327",
-        "bytes": 6494
+        "sha256": "492928dc2d6570254279b99fece6fb8f76ff3d4a0353169246949cc0f3585035",
+        "bytes": 5846
       },
       "zh-Hant/a/severe-bleeding.html": {
         "sha256": "a055686f4b92416cc1573a0b226f168e31fe031025305d2c2b4b344a779590e9",
         "bytes": 6233
       },
       "zh-Hant/a/sheltering-sealing-room.html": {
-        "sha256": "0b51012e84ac23d0495509b7ae9e8b018a26fa8d5694225322599a95b865ad9a",
-        "bytes": 6974
+        "sha256": "4959fe8ac171d2d4abeba38765fb655bbb1e913ddd2f25afbccf12a318876566",
+        "bytes": 6767
       },
       "zh-Hant/a/shock-dehydration-infection.html": {
-        "sha256": "66edcf718f74a40811498a2efe81b05617f6b60408d4b5a5ffda8dda2532db15",
-        "bytes": 5988
+        "sha256": "ed0f0104efac0578a69f588ef53b917c1f68411e1385f5089c0fbacebc363dd1",
+        "bytes": 5564
       },
       "zh-Hant/a/skin-fungal-scabies-care.html": {
-        "sha256": "e67a5f12210cb26b02534bb05f00d3cb00bc58aac0d951b5ae2c88ac71bea6ea",
-        "bytes": 7267
+        "sha256": "980cf51b024fa45c0afee335d7a5ed7c4dcf6368179c0e8604cd4e71659fba7b",
+        "bytes": 6978
       },
       "zh-Hant/a/snow-cold-shelter.html": {
-        "sha256": "be1d07f0966839c453b00d25958fa0c2d6fb2c796861e15e1f34fdd6d3771c71",
-        "bytes": 7093
+        "sha256": "25014f98749670eeb016e2f7735061e0cc9ed939a0339b07c955c39bf799df49",
+        "bytes": 6682
       },
       "zh-Hant/a/solar-still-desalination.html": {
-        "sha256": "d302a2c9d8c843f95b333e000d4e633aadbbcd19dca149480ad9211e662d3fca",
-        "bytes": 6331
+        "sha256": "7c2209481761ea7852db025b371e9b4fd252a5cb558b02c54d31ca12cca1f8db",
+        "bytes": 5941
       },
       "zh-Hant/a/solo-psychology-return.html": {
-        "sha256": "3adcd69e2d93c956cf22f5567e259f4d096d04b22e13c352c6413119eb4cea30",
-        "bytes": 6259
+        "sha256": "5e6e0e9c4dc36f1f02c9a227db774eb8247e1325bbb68785342ef437560b0331",
+        "bytes": 5944
       },
       "zh-Hant/a/sprouts-fast-crops.html": {
-        "sha256": "4607fa52149ac7ad61a11c7ef498d40fa795afb846e49b5674b3c2be5d7bdf31",
-        "bytes": 6368
+        "sha256": "4078258883fdb7d1eefc004733a131bc04d84fe9de8f4cacc05fe339b89d56d9",
+        "bytes": 5949
       },
       "zh-Hant/a/storm-lightning-tornado.html": {
-        "sha256": "e9e95b7f011d8856a1b5547a9ab988abea5244c4fb24e8d5d8102389fc0dae30",
-        "bytes": 6662
+        "sha256": "6b8e1d41da3bd4d68fe944cafae09a455fb117023715d61df3e19c35b1824779",
+        "bytes": 6337
       },
       "zh-Hant/a/stranger-contact-barter.html": {
-        "sha256": "90fc77269b85b573c4ae4ab86f9a0194b253f5deba9b9cc50b477371bbc0b144",
-        "bytes": 6876
+        "sha256": "fa96a731eee12645061da446c6405372d641bd6c99159532f33368a1ed394fe4",
+        "bytes": 6738
       },
       "zh-Hant/a/survival-compost-soil.html": {
-        "sha256": "7e1646af0dc292c8684ec6b95a129d6a5a4dec7b5b46ab4dd0579d9bd4758eff",
-        "bytes": 6816
+        "sha256": "8fa4bc87d1f7f723a9f5a0181c1a0535e54632431f9dc23e2bf2c290b583281b",
+        "bytes": 6210
       },
       "zh-Hant/a/toxic-smoke-co-escape.html": {
-        "sha256": "635be218d779920731a11bd7922991ff182d0a210aa0cacbf87f42412dabc555",
-        "bytes": 5896
+        "sha256": "02efd6e7bd3a9ffeb86fb785c0ec325cc92789cd6d6bb48c291f9090ff4d064f",
+        "bytes": 5771
       },
       "zh-Hant/a/tracking-perimeter-signs.html": {
-        "sha256": "d0c931ef6605f2121257b94ab92557a5ffc983deb2e69cfd11f2bf0c458d2c20",
-        "bytes": 7035
+        "sha256": "204613de633d2070208149b83275e58595a56c2acc92b9c39f61657bcd02cefe",
+        "bytes": 6968
       },
       "zh-Hant/a/vector-pest-control.html": {
-        "sha256": "ef6157d063c2675f82842cfcb207e83539cb8896d5700a9b3a2f729c589b24be",
-        "bytes": 6253
+        "sha256": "7cdf8d37215d05058065c72f25b39cdfa0c5274973884058b8fe227b66fc8ffb",
+        "bytes": 5924
       },
       "zh-Hant/a/vehicle-ruin-overnight.html": {
-        "sha256": "5d3828eeb584ac9053ad8d8c1af9058b029ca68a4f34f21559352add857e2c64",
-        "bytes": 6288
+        "sha256": "767e50e4fd67186f76179438b5cb98571d9c396198d6a52738a9323ce42f1764",
+        "bytes": 5985
       },
       "zh-Hant/a/verify-crisis-over-criteria.html": {
-        "sha256": "ac50254edae9c7c55f19f11d25b6d1a5a7c6f4bbce453c333b343ce9f27c2168",
-        "bytes": 7432
+        "sha256": "13ee1c081de90c4e2d937f6c918963c56a478102b06d9638851f0c0d79caf496",
+        "bytes": 7358
       },
       "zh-Hant/a/visual-acoustic-signaling.html": {
-        "sha256": "ab83667b9ecc07e9ee680f504d4db4987bae766e4f9ff1ece2373a37b1f919b7",
-        "bytes": 8494
+        "sha256": "f9fd7fc31eda4f5ebc5df4cdabb4ecc5414e7ca76f9479c909c38c08ef134256",
+        "bytes": 8398
       },
       "zh-Hant/a/water-contamination-triage.html": {
-        "sha256": "749181c7924e65ecad98a044b09efdb185037f5c7b53432e40333d333f585151",
-        "bytes": 6776
+        "sha256": "fe84bd25f623e9fd4a7d8b31ce20eb1ad2fb5b4e2e82d8215f308873269db7de",
+        "bytes": 6478
       },
       "zh-Hant/a/water-storage-rationing.html": {
-        "sha256": "3257640caf6ae6b622cdadaa70d8c618cb81b205a41da48bdfb680dda0df1ba2",
-        "bytes": 6170
+        "sha256": "8dd82cb5aa3529dfa4787c65b82679c3d0e078454447502a64f1495faffb3edd",
+        "bytes": 6167
       },
       "zh-Hant/a/wet-jungle-shelter.html": {
-        "sha256": "8a00927d88092cb33b7a8d2131bb4564bceecfee3c3bb59534b97d4d96886f42",
-        "bytes": 5889
+        "sha256": "785e3f678f21b6def62d52051520d9a7423f47254eea7e55517d49591ab038c5",
+        "bytes": 5679
       },
       "zh-Hant/a/wet-weather-fire.html": {
-        "sha256": "69b9598d1c648a06a2f6ee22914a8ea0131ec3ed7ffae6e7d2f649c8fff0c0aa",
-        "bytes": 6159
+        "sha256": "083a2b72dbb86f0a1cecd966a7bd67dda2a08db4bce8853d8bbf42219b2f460a",
+        "bytes": 5810
       },
       "zh-Hant/a/wildfire-evacuation.html": {
-        "sha256": "2cbab977f68f1527bfc8d69fb1a24dff95dda427d58a81e9b07a7d323a1d3df7",
-        "bytes": 6563
+        "sha256": "91f10b16ed21e7976ec22a120d10a6ae619a30e2b44e26934d67be3dab66f40d",
+        "bytes": 6273
       },
       "zh-Hant/a/wood-charcoal-fuel-prep.html": {
-        "sha256": "6cf503e810b94a5a4c1760d4f7356f54de4877c67f26ae9d421a7072e728450d",
-        "bytes": 6837
+        "sha256": "2994c7ad91cdb9f91dbba7a9917d5f2b83946690ef99dad1d4337382b0240182",
+        "bytes": 6823
       },
       "zh-Hant/a/wound-cleaning-closure.html": {
-        "sha256": "8703a080556eacea8d61bf91ab57f97b4dcb5050a8d45b518f9c2a0933b1d1c5",
-        "bytes": 6307
+        "sha256": "2710f896f18959c9f04e36463173f63fac694553f42a846cfe4e09c766394016",
+        "bytes": 6092
       },
       "zh-Hant/cards.html": {
         "sha256": "9096c049cddee299e82708a04c01be8384aab98b69596af168c9ae866393325d",
         "bytes": 10135
       },
       "zh-Hant/cards.json": {
-        "sha256": "98a8b533227989ec0c2cb434567617b797d699410ee2a97c7e138e8e4a036fc2",
-        "bytes": 138931
+        "sha256": "dc7bc328d16655c67fa0b0739ca5989203b22331e3f520a5656601af61ace313",
+        "bytes": 135226
       },
       "zh-Hant/clone.html": {
-        "sha256": "e7fdd3e602a23d422809ed3fd637d48f51cdf3e60038341942eff55c53fbb51f",
+        "sha256": "b6dcc00fd4b50bb52a09f6ee8d08b506e23516fa1ee547dff450c3a0519d90b5",
         "bytes": 13478
       },
       "zh-Hant/d/detection-signals/index.html": {
-        "sha256": "f5655f429b9c1481ded7dbd870cb666826e1bec1d992775d942b7b4278088e08",
-        "bytes": 5130
+        "sha256": "119b63941398fa71135b737b755b61008926f9d073df862d222f2cad420ecfdb",
+        "bytes": 4933
       },
       "zh-Hant/d/fire-energy/index.html": {
-        "sha256": "f20536ff506db80169ea1bec452de3d0477d4fdfda0427d28a7823dbc6b6e0de",
-        "bytes": 5364
+        "sha256": "370a1fdc0d2946deeee67663262c4bf3c262c3d2b5099d622446f8f05e3654c9",
+        "bytes": 5180
       },
       "zh-Hant/d/food-preservation/index.html": {
-        "sha256": "e576d3b6e590d1aa10ba494a69be5fc0c070a79d5e96395b374a7f69a4ae68eb",
-        "bytes": 7567
+        "sha256": "26c459b0215662dc2f6accd37a247572af7bce5f1cd96cef31f9ebe4b44bdf0e",
+        "bytes": 7278
       },
       "zh-Hant/d/group-psychology/index.html": {
-        "sha256": "111a1d465a6367b6f4b6ed65e24936cd52973249c201ff78f9f1a2cd5fc1925c",
-        "bytes": 5785
+        "sha256": "709ae2560872b654c29470b0d899cce6ab05ee33f6f2de3f9d8a18f55032cb3d",
+        "bytes": 5612
       },
       "zh-Hant/d/nuclear-cbrn/index.html": {
-        "sha256": "5858d693f4cf421f910e5e4e8eca2387c2a92ec2fc9baf43ee3c8135f8d1cdd8",
-        "bytes": 4945
+        "sha256": "4200f486aa1af3d36bde2346e5e6c5c9166efd166a8ea9e6d0336e467fd8b81b",
+        "bytes": 4818
       },
       "zh-Hant/d/pandemic-sanitation/index.html": {
-        "sha256": "0bfedd15aa0e909f2eb3924deaac6f97ccd21e1a0578f1b6ce34fe066786bac7",
-        "bytes": 5023
+        "sha256": "45d4dfe6876011cc927e5af32fb0ca6086620cc36072f347e2df11ba9d8ab44e",
+        "bytes": 4814
       },
       "zh-Hant/d/shelter-climate/index.html": {
-        "sha256": "176b669f9bcd4500ea00ca73ce0966a9000c4934d33da366b00fd9b6882e1a63",
-        "bytes": 5984
+        "sha256": "a05b09cfaf09c2f97c9ac5febd0101944b6d9bfd2c91ffa5d1c92d8d6f13e22c",
+        "bytes": 5787
       },
       "zh-Hant/d/tools-knots/index.html": {
-        "sha256": "cf80a1e73d024712595d35bd51502b24e775bbceb716beac9e5842039ca64b63",
-        "bytes": 5362
+        "sha256": "97adf0e16ab5f9d295b73d17bd4ce02e34610d06751e456c7f040dfd5f160a13",
+        "bytes": 5023
       },
       "zh-Hant/d/trauma-medical/index.html": {
-        "sha256": "22877cfcd7d06a1c0f587cfbb62bc983083c329163f384e263e2159ad0d70832",
-        "bytes": 8241
+        "sha256": "ac505cab298fc05c6b12f8eac3e4b84fa30351b2c656a4e6378ce403ef8e5368",
+        "bytes": 7986
       },
       "zh-Hant/d/water/index.html": {
-        "sha256": "4c9c2859c250578ef73e18e019c1207732c1a9d16707b4240f31e379c9672f54",
-        "bytes": 4915
+        "sha256": "1304133da53e8054f73173e0eff479d41f7900423b023afca93376438a492099",
+        "bytes": 4717
       },
       "zh-Hant/f/critical-trauma/index.html": {
-        "sha256": "d02cd7dae21c0a733b051aaa720d8edae2804a8197943f56a34f37788e803e2e",
-        "bytes": 9473
+        "sha256": "0ce3b071de9c6cf8d09ee4a1e0cb7d0770aff8bea648d2927d483bee602db84c",
+        "bytes": 9015
       },
       "zh-Hant/f/extreme-cold/index.html": {
-        "sha256": "75adbb4c72d8a28056e80550a648389a82c89482207f32c0f3640fc96f2db006",
-        "bytes": 9635
+        "sha256": "b55b12b2aaafc7e4e147f13a04bf5ac748c16058a623bbd59427096ede53262c",
+        "bytes": 9078
       },
       "zh-Hant/f/extreme-heat-water/index.html": {
-        "sha256": "e82c278e665c62c0b5746d8111d4a4f2b3e9fad9ffc2743639b20041535baa1c",
-        "bytes": 8341
+        "sha256": "d7c745848b476b38538f8178b147e6f2fbbb9f678aa1135fff34a768f5c11c8f",
+        "bytes": 7959
       },
       "zh-Hant/f/field-care-rehab/index.html": {
-        "sha256": "396b48435f5fd6244870444daf4039bcb9030f91a1c5d68b30d944a63212e042",
-        "bytes": 9921
+        "sha256": "f61f7d05df2e8a01bd5004f787c993ada73f3209252f216b7f0ce194ab02bdf9",
+        "bytes": 9526
       },
       "zh-Hant/f/group-camp/index.html": {
-        "sha256": "4aca0ecb79ef1009445def73e4b19018c0953d425c2d03559ed2b9a69e4d029c",
-        "bytes": 10074
+        "sha256": "98267c218e769645e7a7d9768b6894f21d151b0dd7a72989ff964b725cdb2f37",
+        "bytes": 9442
       },
       "zh-Hant/f/long-term-living/index.html": {
-        "sha256": "4726ee8f854139ecf432fd03f8d45e5ba5b086360144a4283a541ac7d30cca3e",
-        "bytes": 10013
+        "sha256": "0483e34e3fdb6d57e2d591518db981d7f08745a933107f0c4b065a98a2e784d8",
+        "bytes": 9528
       },
       "zh-Hant/f/nuclear-72h/index.html": {
-        "sha256": "e3d6e0ab7e87fca11507e178cc90d5c1018b403e85e66a08c1214aec348de3e2",
-        "bytes": 9767
+        "sha256": "e837c372ddb770d724b880b150a99116a1eb0ee485b734bd40c32e42c3aa3346",
+        "bytes": 9330
       },
       "zh-Hant/f/pandemic-evac/index.html": {
-        "sha256": "5c868a0eefdee8636bb4de53a89c47e491532152d776f0e8d7d1f2e8d5d52908",
-        "bytes": 9806
+        "sha256": "032c3dd9efb28c5c155702dab790cb0b5a34cedd8da9216a7a45a33bb5b4825c",
+        "bytes": 9363
       },
       "zh-Hant/f/severe-weather/index.html": {
-        "sha256": "a095152b523784946cf3b113b440e725bea8f86ed5b5d5c6a4305ae43ae29108",
-        "bytes": 9905
+        "sha256": "bcefab8b2bdb88b4331e996302931198f39cccfcddaf95017af112c24b990aee",
+        "bytes": 9457
       },
       "zh-Hant/f/wilderness-72h/index.html": {
-        "sha256": "229bef361e3510adfc8ee21abb9533e2f81a3a91e79f671f40b08c0b7c33fa1d",
-        "bytes": 9835
+        "sha256": "347df2453f5cb9b4652935a836367b3f4571f94020999d9dfd4416d29b790c3b",
+        "bytes": 9314
       },
       "zh-Hant/index.html": {
         "sha256": "11512ec57aa2a690844289ad61b57fd4cf64ddc64837e71067c26963fc89ed48",
         "bytes": 6443
       },
       "zh-Hant/offline.html": {
-        "sha256": "24bbe0f9f693ce6e733960e0ae9325025fbd6d186a84bc743bf612415bc34ae5",
-        "bytes": 457206
+        "sha256": "62867cb1b38811db1de9bd16e204e2b7cf7fd8addb68fe6dbb0a9de5bdedf96b",
+        "bytes": 416869
       },
       "zh-Hant/search.json": {
-        "sha256": "445d5ab1a079490523485dd9c9af3c718ae7d9c7cae9b3ec47d569fe76a4b5da",
-        "bytes": 36390
+        "sha256": "af2762b0aa624c4ab7813e3ea0705ba800c56dc65fceb3c8d9a236748a755c16",
+        "bytes": 38752
       }
     }
   },
