@@ -1,0 +1,22 @@
+/*
+  Cache-Control: public, max-age=300
+
+/sw.js
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/manifest.json
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/manifest.sig
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/keys.json
+  ! Cache-Control
+  Cache-Control: no-cache
+
+/keys.sig
+  ! Cache-Control
+  Cache-Control: no-cache
